@@ -2,7 +2,7 @@
 
 **Bioinformatic tools for targeted and untargeted LC-MS metabolomics**
 
-This repository contains two Python tools developed in my MSc thesis in Bioinformatics and Computational Biology (Faculty of Sciences, University of Porto). The work was carried out at CIIMAR within the *CyanoBioMe* project. The tools were built to speed up the discovery and comparison of metabolites in large mass spectrometry datasets from cyanobacterial biofilms, but they can be applied to other LC-MS metabolomics studies.
+This repository contains two Python tools developed in my MSc thesis in Bioinformatics and Computational Biology (Faculty of Sciences, University of Porto). The work was carried out at CIIMAR within the *CyanoBioMe* project (Dr. Adriana Rego). The tools were built to speed up the discovery and comparison of metabolites in large mass spectrometry datasets from cyanobacterial biofilms, but they can be applied to other LC-MS metabolomics studies.
 
 | Tool | Approach | Main question it answers |
 |---|---|---|
@@ -17,7 +17,7 @@ PeakCatcher reads a list of target ions (*m/z* + retention time) and searches fo
 
 - finds the apex of the chromatographic peak (most intense MS1 scan inside the RT window)
 - reports the detected *m/z*, intensity and mass error (ppm)
-- diagnoses **halogenation** (1–3 Cl, 1–2 Br, Cl + Br) by comparing the measured isotope pattern with the theoretical one
+- diagnoses **halogenation** (Cl, Br, Cl + Br) by comparing the measured isotope pattern with the theoretical one
 - looks for common **adducts** ([M+Na]+, [M+NH4]+, [M+K]+, [2M+H]+, …)
 - annotates the **¹³C, ¹⁵N, ¹⁸O and ³⁴S** isotope peaks and estimates the number of carbons
 - saves an Xcalibur-style **spectrum plot** (SVG) for every detected target
