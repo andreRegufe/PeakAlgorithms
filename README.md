@@ -34,7 +34,7 @@ PeakCompare is a hybrid **MZmine + Python** pipeline. From raw `.mzML` files to 
 4. compares each **treatment** group against each **reference** group (% change, exclusive features); replicates of the same group are averaged
 5. exports an Excel table and relative-abundance plots (PNG + SVG)
 
-**Validation:** In the master thesis, PeakCompare was applied to a co-culture assay between two cyanobacterial strains at three inoculum ratios, sampled at day 3 and day 14. Combined with a statistical analysis in R (`limma`), it revealed a metabolomic profile characteristic of the co-culture, with metabolites induced or suppressed relative to the monocultures.
+**Validation:** In the master thesis, PeakCompare was applied to a co-culture assay between two cyanobacterial strains at three inoculum ratios, sampled at day 3 and day 14. Combined with a statistical analysis in R (`limma`), it revealed a metabolomic profile characteristic of the co-culture, with metabolites induced or suppressed relative to the monocultures. The current thresholds are optimized for Orbitrap data collection.
 
 ---
 
@@ -169,12 +169,13 @@ Raw data files (`.mzML`) are not included in the repository because of their siz
 
 If you use these tools, please cite:
 
-> Regufe, A. F. (2026). *Microbiome Composition and Functioning of Environmental Cyanobacterial Biofilms*. MSc thesis, Faculty of Sciences, University of Porto.
+?????????
 
 ## 👤 Author
 
 **André Freitas Regufe**, MSc in Bioinformatics and Computational Biology<br>
 CIIMAR – Interdisciplinary Centre of Marine and Environmental Research
+FCUP - Faculty of Sciences, University of Porto
 
 Supervision: Adriana Rego, Pedro Nuno Leão and Ana Vieira
 
