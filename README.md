@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/peakc_logo.png" alt="PeakC logo" width="600">
+</p>
+
 # PeakCatcher & PeakCompare
 
 **Bioinformatic tools for targeted and untargeted LC-MS metabolomics**
@@ -9,9 +13,17 @@ This repository contains two Python tools developed in my MSc thesis in Bioinfor
 | **PeakCatcher** | Targeted | *What is in my sample? Which adducts are present? What main isotopes exist and how many?* |
 | **PeakCompare** | Untargeted | *Which metabolites differ between my experimental groups?* |
 
+<p align="center">
+  <img src="docs/images/peakalgorithms_overview_dark.svg" alt="PeakCatcher and PeakCompare workflow" width="900">
+</p>
+
 ---
 
 ## 🎯 PeakCatcher: targeted compound characterisation
+
+<p align="center">
+  <img src="docs/images/peakcatcher_demo.gif" alt="PeakCatcher animation" width="800">
+</p>
 
 PeakCatcher reads a list of target ions (*m/z* + retention time) and searches for them in the corresponding `.mzML` files. For each target it:
 
@@ -22,9 +34,13 @@ PeakCatcher reads a list of target ions (*m/z* + retention time) and searches fo
 - annotates the **¹³C, ¹⁵N, ¹⁸O and ³⁴S** isotope peaks and estimates the number of carbons
 - saves an Xcalibur-style **spectrum plot** (SVG) for every detected target
 
-**Validation:** In the master thesis, ten environmental cyanobacterial biofilm samples were analysed and PeakCatcher identified a halogenated compound in two samples. The result was confirmed by manual chromatogram inspection in Thermo Fisher Xcalibur Software.
+**Validation:** In the master's thesis, ten environmental cyanobacterial biofilm samples were analysed and PeakCatcher identified a halogenated compound in two samples. The result was confirmed by manual chromatogram inspection in Thermo Fisher Xcalibur Software.
 
 ## 📊 PeakCompare: untargeted comparison of metabolomic profiles
+
+<p align="center">
+  <img src="docs/images/peakcompare_demo.gif" alt="PeakCompare animation" width="800">
+</p>
 
 PeakCompare is a hybrid **MZmine + Python** pipeline. From raw `.mzML` files to the final report, it runs with a single command. It works with any design with at least two conditions, from a simple *control vs treated* comparison to *two monocultures vs several co-cultures*:
 
@@ -34,7 +50,7 @@ PeakCompare is a hybrid **MZmine + Python** pipeline. From raw `.mzML` files to 
 4. compares each **treatment** group against each **reference** group (% change, exclusive features); replicates of the same group are averaged
 5. exports an Excel table and relative-abundance plots (PNG + SVG)
 
-**Validation:** In the master thesis, PeakCompare was applied to a co-culture assay between two cyanobacterial strains at three inoculum ratios, sampled at day 3 and day 14. Combined with a statistical analysis in R (`limma`), it revealed a metabolomic profile characteristic of the co-culture, with metabolites induced or suppressed relative to the monocultures. The current thresholds are optimized for Orbitrap data collection.
+**Validation:** In the master's thesis, PeakCompare was applied to a co-culture assay between two cyanobacterial strains at three inoculum ratios, sampled at day 3 and day 14. Combined with a statistical analysis in R (`limma`), it revealed a metabolomic profile characteristic of the co-culture, with metabolites induced or suppressed relative to the monocultures. The current thresholds are optimized for Orbitrap data collection.
 
 ---
 
@@ -70,8 +86,9 @@ On GitHub you can also click **Code → Download ZIP** instead of `git clone`: e
 
    - `Sample`: name of the `.mzML` file **without** the extension
    - `mz`: *m/z* of the [M+H]+ ion · `rt`: retention time in minutes
-  
-> 💡 **Note:** the `mz` and `rt` values can be obtained with different software tools. In the master's thesis, the targets were selected after a molecular networking analysis in GNPS2, which clustered the data. Since PeakCatcher is a targeted tool, it needs to know where to look in the chromatograms.
+
+   > 💡 **Note:** the `mz` and `rt` values can be obtained with different software tools. In the master's thesis, the targets were selected after a molecular networking analysis in GNPS2, which clustered the data. Since PeakCatcher is a targeted tool, it needs to know where to look in the chromatograms.
+3. Run:
    ```bash
    python PeakCatcher/PeakCatcher.py
    ```
@@ -144,6 +161,7 @@ On GitHub you can also click **Code → Download ZIP** instead of `git clone`: e
 ```
 ├── README.md
 ├── requirements.txt
+├── docs/images/                figure and animations used in this README
 ├── PeakCatcher/
 │   ├── PeakCatcher.py          ▶️ run this file
 │   ├── config.py               ✏️ inputs, outputs and parameters (edit here)
@@ -170,13 +188,17 @@ Raw data files (`.mzML`) are not included in the repository because of their siz
 
 If you use these tools, please cite:
 
-?????????
+> Regufe, A. F. (2026). *PeakAlgorithms: PeakCatcher and PeakCompare* (Version 1.0) [Computer software]. https://github.com/andreRegufe/PeakAlgorithms
+
+These tools were developed in:
+
+> Regufe, A. F. (2026). *Microbiome Composition and Functioning of Environmental Cyanobacterial Biofilms* [Unpublished master's thesis]. Faculty of Sciences, University of Porto.
 
 ## 👤 Author
 
 **André Freitas Regufe**, MSc in Bioinformatics and Computational Biology<br>
-CIIMAR – Interdisciplinary Centre of Marine and Environmental Research
-FCUP - Faculty of Sciences, University of Porto
+CIIMAR – Interdisciplinary Centre of Marine and Environmental Research<br>
+FCUP – Faculty of Sciences, University of Porto
 
 Supervision: Adriana Rego, Pedro Nuno Leão and Ana Vieira
 
