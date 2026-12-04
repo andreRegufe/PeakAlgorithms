@@ -242,6 +242,9 @@ def check_settings():
 
 def check_input_files():
     """Stops and suggests a SAMPLES block if the .mzML files do not match SAMPLES."""
+    if not MZML_FOLDER.is_dir():
+        MZML_FOLDER.mkdir(parents=True, exist_ok=True)
+        print(f"[*] Created the input folder: {MZML_FOLDER}")
     missing = [f.name for f in MZML_FILES if not f.exists()]
     if not missing:
         return
