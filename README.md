@@ -22,7 +22,7 @@ PeakCatcher reads a list of target ions (*m/z* + retention time) and searches fo
 - annotates the **¹³C, ¹⁵N, ¹⁸O and ³⁴S** isotope peaks and estimates the number of carbons
 - saves an Xcalibur-style **spectrum plot** (SVG) for every detected target
 
-**Validation:** in ten environmental cyanobacterial biofilm samples, PeakCatcher identified a halogenated compound in two samples. The result was confirmed by manual chromatogram inspection in Thermo Xcalibur.
+**Validation:** In the master thesis, ten environmental cyanobacterial biofilm samples were analysed and PeakCatcher identified a halogenated compound in two samples. The result was confirmed by manual chromatogram inspection in Thermo Fisher Xcalibur Software.
 
 ## 📊 PeakCompare: untargeted comparison of metabolomic profiles
 
@@ -34,7 +34,7 @@ PeakCompare is a hybrid **MZmine + Python** pipeline. From raw `.mzML` files to 
 4. compares each **treatment** group against each **reference** group (% change, exclusive features); replicates of the same group are averaged
 5. exports an Excel table and relative-abundance plots (PNG + SVG)
 
-**Validation:** PeakCompare was applied to a co-culture assay between two cyanobacterial strains at three inoculum ratios, sampled at day 3 and day 14. Combined with a statistical analysis in R (`limma`), it revealed a metabolomic profile characteristic of the co-culture, with metabolites induced or suppressed relative to the monocultures.
+**Validation:** In the master thesis, PeakCompare was applied to a co-culture assay between two cyanobacterial strains at three inoculum ratios, sampled at day 3 and day 14. Combined with a statistical analysis in R (`limma`), it revealed a metabolomic profile characteristic of the co-culture, with metabolites induced or suppressed relative to the monocultures.
 
 ---
 
