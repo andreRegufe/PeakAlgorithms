@@ -1,8 +1,8 @@
 <p align="center">
   <img src="docs/images/peakC_logo.png" alt="PeakC logo" width="700">
 </p>
-# PeakCatcher & PeakCompare
 
+# PeakCatcher & PeakCompare
 **Bioinformatic tools for targeted and untargeted LC-MS metabolomics**
 
 This repository contains two Python tools developed in my MSc thesis in Bioinformatics and Computational Biology (Faculty of Sciences, University of Porto). The work was carried out at CIIMAR within the *CyanoBioMe* project (Dr. Adriana Rego). The tools were built to speed up the discovery and comparison of metabolites in large mass spectrometry datasets from cyanobacterial biofilms, but they can be applied to other LC-MS metabolomics studies.
