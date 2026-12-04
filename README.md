@@ -13,10 +13,6 @@ This repository contains two Python tools developed in my MSc thesis in Bioinfor
 | **PeakCatcher** | Targeted | *What is in my sample? Which adducts are present? What main isotopes exist and how many?* |
 | **PeakCompare** | Untargeted | *Which metabolites differ between my experimental groups?* |
 
-<p align="center">
-  <img src="docs/images/peakalgorithms_overview_dark.svg" alt="PeakCatcher and PeakCompare workflow" width="900">
-</p>
-
 ---
 
 ## 🎯 PeakCatcher: targeted compound characterisation
