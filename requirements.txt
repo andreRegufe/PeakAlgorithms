@@ -1,0 +1,15 @@
+# PeakCatcher & PeakCompare - Python dependencies
+# Python 3.9 or newer (developed and tested with Python 3.9.6)
+# Install with:  pip install -r requirements.txt
+#
+# Minimum versions allow installation on newer Python versions.
+# The versions used during development are shown on the right.
+
+numpy>=1.23          # tested: 2.0.2
+pandas>=1.5          # tested: 2.3.3
+openpyxl>=3.1        # tested: 3.1.5  - read/write Excel files (.xlsx)
+matplotlib>=3.6      # tested: 3.9.4
+seaborn>=0.12        # tested: 0.13.2 - PeakCompare plots
+pyteomics==4.7.5     # PeakCatcher: reading .mzML files. Fixed version: newer releases
+                     # need Python 3.10+ and the extra package psims
+lxml>=4.9            # tested: 6.0.2  - required by pyteomics
