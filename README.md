@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/peakc_logo2.png" alt="PeakC logo" width="800">
+  <img src="docs/images/peakc_logo2.png" alt="PeakC logo" width="700">
 </p>
 
 # PeakCatcher & PeakCompare
