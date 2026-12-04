@@ -1,7 +1,6 @@
 <p align="center">
   <img src="docs/images/peakC_logo.png" alt="PeakC logo" width="700">
 </p>
-
 # PeakCatcher & PeakCompare
 
 **Bioinformatic tools for targeted and untargeted LC-MS metabolomics**
