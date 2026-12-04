@@ -32,13 +32,20 @@ def check_inputs():
     """Stops with a clear message if an input file or folder is missing."""
     missing = [p for p in (config.TARGET_TABLE, config.ADDUCTS_TABLE, config.ISOTOPES_TABLE)
                if not p.exists()]
-    if not config.FOLDER_MZML.is_dir():
-        missing.append(config.FOLDER_MZML)
     if missing:
         print("[!] The following files/folders were not found:")
         for p in missing:
             print(f"    - {p}")
         print("    Check the paths in config.py.")
+        sys.exit(1)
+
+    # Create the .mzML input folder if it does not exist yet
+    if not config.FOLDER_MZML.is_dir():
+        config.FOLDER_MZML.mkdir(parents=True, exist_ok=True)
+        print(f"[*] Created the input folder: {config.FOLDER_MZML}")
+    if not any(f.suffix.lower() == ".mzml" for f in config.FOLDER_MZML.iterdir()):
+        print(f"[!] No .mzML files found in {config.FOLDER_MZML}")
+        print("    Copy your .mzML files to this folder and run PeakCatcher again.")
         sys.exit(1)
 
 
