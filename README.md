@@ -71,8 +71,7 @@ On GitHub you can also click **Code → Download ZIP** instead of `git clone`: e
    - `Sample`: name of the `.mzML` file **without** the extension
    - `mz`: *m/z* of the [M+H]+ ion · `rt`: retention time in minutes
   
-> 💡 **Note** `mz` and `rt` can be obtained through various softwares. In the master thesis, the targets were chosen after the analysis on GNPS2 software that clustered the data. Since PeakCatcher is a targeted tool it needs to know were to look in the chromatograms. 
-3. Run:
+> 💡 **Note:** the `mz` and `rt` values can be obtained with different software tools. In the master's thesis, the targets were selected after a molecular networking analysis in GNPS2, which clustered the data. Since PeakCatcher is a targeted tool, it needs to know where to look in the chromatograms.
    ```bash
    python PeakCatcher/PeakCatcher.py
    ```
